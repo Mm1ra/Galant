@@ -19,8 +19,8 @@
   <title>Наши лошади — конный клуб Galant</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/images/galant-08.jpg" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="assets/styles.css?v=20261128o">
-  <script src="assets/script.js?v=20261128o" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261128p">
+  <script src="assets/script.js?v=20261128p" defer></script>
 </head>
 <body>
 <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
@@ -184,11 +184,14 @@
 
   <button class="to-top" type="button" data-to-top aria-label="Вернуться к началу сайта" title="Наверх"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></button>
 
-  <nav class="social-float" aria-label="Социальные сети">
-    <a class="social-link" href="https://vk.ru/club130927678" target="_blank" rel="noopener noreferrer" aria-label="Galant во ВКонтакте"><span class="social-vk" aria-hidden="true">VK</span></a>
-    <a class="social-link" href="https://t.me/Kk_Galant" target="_blank" rel="noopener noreferrer" aria-label="Galant в Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg></a>
-    <a class="social-link" href="https://wa.me/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в WhatsApp"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></a>
-    <a class="social-link" href="https://viber.click/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в Viber"><svg class="icon" aria-hidden="true"><use href="#icon-viber"></use></svg></a>
+  <nav class="social-float" aria-label="Соцсети и мессенджеры" data-social-float>
+    <button class="social-link social-toggle" type="button" data-social-toggle aria-expanded="false" aria-controls="social-panel" aria-label="Связаться через соцсети" title="Связаться с клубом"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg></button>
+    <div class="social-panel" id="social-panel" data-social-panel>
+      <a class="social-link" href="https://vk.ru/club130927678" target="_blank" rel="noopener noreferrer" aria-label="Galant во ВКонтакте" title="ВКонтакте"><svg class="icon" aria-hidden="true"><use href="#icon-vk"></use></svg><span>ВКонтакте</span></a>
+      <a class="social-link" href="https://t.me/Kk_Galant" target="_blank" rel="noopener noreferrer" aria-label="Galant в Telegram" title="Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg><span>Telegram</span></a>
+      <a class="social-link" href="https://wa.me/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в WhatsApp" title="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span>WhatsApp</span></a>
+      <a class="social-link" href="https://viber.click/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в Viber" title="Viber"><svg class="icon" aria-hidden="true"><use href="#icon-viber"></use></svg><span>Viber</span></a>
+    </div>
   </nav>
 
   <dialog class="photo-modal" id="photo-viewer" aria-label="Просмотр фотографии">
