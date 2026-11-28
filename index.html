@@ -19,8 +19,8 @@
   <title>Конный клуб Galant — удача в седле</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/images/galant-02.jpg" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="assets/styles.css?v=20261008k">
-  <script src="assets/script.js?v=20261008k" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261128o">
+  <script src="assets/script.js?v=20261128o" defer></script>
 </head>
 <body>
 <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
@@ -32,6 +32,7 @@
   <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M7 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M10 7l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
@@ -219,7 +220,7 @@
       </div>
     </section>
 
-    <section class="section section-dark">
+    <section class="section section-dark-soft">
       <div class="container">
         <div class="section-header reveal">
           <div class="section-header-copy">
@@ -236,14 +237,14 @@
       </div>
     </section>
 
-    <section class="section location-section section-dark" id="location" style="padding-top:0">
+    <section class="section location-section section-dark" id="location">
       <div class="container location-grid">
         <div class="location-copy reveal">
           <span class="kicker" style="color:var(--lime)">Как нас найти</span>
           <h2 class="section-title" style="margin-top:22px">Приезжайте в <em style="color:var(--lime)">Галант</em></h2>
           <p class="section-copy">Клуб находится в деревне Верея Раменского муниципального округа. Точные входные координаты и маршрут доступны на карте.</p>
           <div class="contact-list">
-            <div class="contact-item"><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg><div><span>Адрес</span><strong>Московская область, д. Верея, Островское шоссе, 20</strong></div></div>
+            <div class="contact-item"><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg><div><span>Адрес</span><strong>Московская область, Раменский муниципальный округ, д. Верея, Островецкое шоссе, д. 20</strong></div></div>
             <div class="contact-item"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><div><span>Телефон</span><a href="tel:+79997156651">+7 (999) 715-66-51</a></div></div>
             <div class="contact-item"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><div><span>Режим</span><strong>Ежедневно, 10:00–22:00</strong></div></div>
           </div>
@@ -379,7 +380,7 @@
           <div class="footer-contact">
             <a class="top-phone" href="tel:+79997156651"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>+7 (999) 715-66-51</span></a>
             <a href="mailto:bisill63@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg><span>bisill63@gmail.com</span></a>
-            <p><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg><span>д. Верея, Островское шоссе, 20</span></p>
+            <p><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg><span>Раменский муниципальный округ, д. Верея, Островецкое шоссе, д. 20</span></p>
             <p><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><span>Ежедневно, 10:00–22:00</span></p>
           </div>
         </div>
@@ -391,9 +392,11 @@
     </div>
   </footer>
 
+  <button class="to-top" type="button" data-to-top aria-label="Вернуться к началу сайта" title="Наверх"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></button>
+
   <nav class="social-float" aria-label="Социальные сети">
-    <a class="social-link" href="https://vk.ru/horsegalant" target="_blank" rel="noopener noreferrer" aria-label="Galant во ВКонтакте"><span class="social-vk" aria-hidden="true">VK</span></a>
-    <a class="social-link" href="https://t.me/+79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg></a>
+    <a class="social-link" href="https://vk.ru/club130927678" target="_blank" rel="noopener noreferrer" aria-label="Galant во ВКонтакте"><span class="social-vk" aria-hidden="true">VK</span></a>
+    <a class="social-link" href="https://t.me/Kk_Galant" target="_blank" rel="noopener noreferrer" aria-label="Galant в Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg></a>
     <a class="social-link" href="https://wa.me/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в WhatsApp"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></a>
     <a class="social-link" href="https://viber.click/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в Viber"><svg class="icon" aria-hidden="true"><use href="#icon-viber"></use></svg></a>
   </nav>
@@ -414,6 +417,7 @@
       </div>
       <label class="form-consent"><input name="consent" type="checkbox" required><span>Я согласен(на) на обработку контактных данных для связи по записи.</span></label>
       <fieldset class="booking-channel-field"><legend>Куда отправить заявку</legend><div class="booking-channels" role="radiogroup" aria-label="Канал отправки"><button class="channel-btn is-active" type="button" data-booking-channel="whatsapp" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span>WhatsApp</span></button><button class="channel-btn" type="button" data-booking-channel="telegram" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg><span>Telegram</span></button><button class="channel-btn" type="button" data-booking-channel="vk" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-vk"></use></svg><span>ВКонтакте</span></button><button class="channel-btn" type="button" data-booking-channel="sms" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>SMS</span></button></div></fieldset>
+      <a class="booking-channel-link" data-booking-channel-link href="#" target="_blank" rel="noopener noreferrer" hidden></a>
       <div class="booking-copy" hidden><label for="booking-message">Текст заявки</label><textarea id="booking-message" rows="5" readonly></textarea><button class="button button-outline button-small" type="button" data-booking-copy>Скопировать<svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></button></div>
       <p class="form-status" data-form-status aria-live="polite"></p>
       <div class="modal-actions">

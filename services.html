@@ -19,8 +19,8 @@
   <title>Услуги и цены — конный клуб Galant</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/images/galant-09.jpg" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="assets/styles.css?v=20261008k">
-  <script src="assets/script.js?v=20261008k" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261128o">
+  <script src="assets/script.js?v=20261128o" defer></script>
 </head>
 <body>
 <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
@@ -32,6 +32,7 @@
   <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M7 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M10 7l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
@@ -72,7 +73,7 @@
   </nav>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="page-hero page-hero-light">
       <div class="container page-hero-grid">
         <div class="page-hero-copy reveal">
           <span class="eyebrow">Услуги и стоимость</span>
@@ -92,7 +93,7 @@
       </div>
     </section>
 
-    <section class="level-section" id="prices">
+    <section class="level-section section-cream" id="prices">
       <div class="container">
         <div class="level-switch-wrap reveal">
           <div class="level-switch" role="tablist" aria-label="Выберите уровень всадника">
@@ -103,8 +104,11 @@
 
         <div class="level-panel" id="panel-beginner" role="tabpanel" aria-labelledby="tab-beginner">
           <div class="level-intro reveal">
-            <h2>Шаг и первая рысь<br>для новичков</h2>
-            <p>Можно начать со спокойного шага или добавить первую ритмичную рысь под контролем инструктора. Подходит, если вы ещё не пробовали или хотите вернуться к занятиям без спешки.</p>
+            <div class="level-intro-copy">
+              <span class="kicker">Новичкам</span>
+              <h2 class="section-title">Шаг и <em>первая рысь</em></h2>
+            </div>
+            <p class="section-copy">Можно начать со спокойного шага или добавить первую ритмичную рысь под контролем инструктора. Подходит, если вы ещё не пробовали или хотите вернуться к занятиям без спешки.</p>
           </div>
           <div class="service-grid">
             <article class="price-card reveal">
@@ -136,8 +140,11 @@
 
         <div class="level-panel" id="panel-experienced" role="tabpanel" aria-labelledby="tab-experienced" hidden>
           <div class="level-intro reveal">
-            <h2>Больше скорости.<br>Больше маршрута</h2>
-            <p>Для всадников, которые уверенно держат шаг и рысь. Отдельные программы включают ускорение и полноценный галоп.</p>
+            <div class="level-intro-copy">
+              <span class="kicker">Опытным всадникам</span>
+              <h2 class="section-title">Больше скорости.<br><em>Больше маршрута</em></h2>
+            </div>
+            <p class="section-copy">Для всадников, которые уверенно держат шаг и рысь. Отдельные программы включают ускорение и полноценный галоп.</p>
           </div>
           <div class="service-grid">
             <article class="price-card reveal"><span class="price-index">ШАГ И РЫСЬ</span><h3>Шаг и рысь</h3><p>Уверенное движение вперёд без спешки — базовый темп для опытных.</p><div class="price-meta"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>60 минут</div><div class="price-card-bottom"><div class="price-value">3 500 ₽<small>за прогулку</small></div><button class="button button-outline button-small" type="button" data-booking="Шаг и рысь, 1 час" data-duration="60">Записаться</button></div></article>
@@ -153,7 +160,7 @@
       </div>
     </section>
 
-    <section class="section" id="trainings">
+    <section class="section section-sage" id="trainings">
       <div class="container">
         <div class="section-header reveal">
           <div class="section-header-copy"><span class="kicker">Тренировки и абонементы</span><h2 class="section-title">Занимайтесь <em>регулярно</em></h2></div>
@@ -195,6 +202,10 @@
           <article class="price-card reveal">
             <span class="price-index">ВИДЕО</span><h3>Видеосопровождение</h3><p>Съёмка видео с прогулки или тренировки — попадёте в кадр вместе с лошадью.</p><div class="price-meta"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>1 час</div>
             <div class="price-card-bottom"><div class="price-value">1 000 ₽<small>за час</small></div><button class="button button-outline button-small" type="button" data-booking="Видеосопровождение, 1 час" data-duration="60">Записаться</button></div>
+          </article>
+          <article class="price-card price-card-featured reveal">
+            <span class="price-badge">Помощь Драгону</span><span class="price-index">ФОТОСЕССИЯ</span><h3>С конём Драгоном</h3><p>Живые кадры и доброе дело: часть оплаты идёт на лечение Драгона.</p><div class="price-meta"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>40–60 минут</div>
+            <div class="price-card-bottom"><div class="price-value">3 500 ₽<small>до 25 фото</small></div><button class="button button-accent button-small" type="button" data-dragon-open>Подробнее<svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></button></div>
           </article>
         </div>
         <p class="price-note" style="margin-bottom:20px">Принимаем группы и компании до 8 человек — уточните количество гостей при записи.</p>
@@ -255,18 +266,74 @@
           <p>Конные прогулки и верховая езда в Раменском районе. Отдыхайте среди природы и двигайтесь в комфортном темпе.</p>
         </div>
         <div><h2 class="footer-title">Навигация</h2><nav class="footer-links" aria-label="Навигация в подвале"><a href="index.html">Главная</a><a href="services.html">Услуги и цены</a><a href="horses.html">Наши лошади</a><a href="index.html#location">Контакты и карта</a></nav></div>
-        <div><h2 class="footer-title">Связаться</h2><div class="footer-contact"><a class="top-phone" href="tel:+79997156651"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>+7 (999) 715-66-51</span></a><a href="mailto:bisill63@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg><span>bisill63@gmail.com</span></a><p><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg><span>д. Верея, Островское шоссе, 20</span></p><p><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><span>Ежедневно, 10:00–22:00</span></p></div></div>
+        <div><h2 class="footer-title">Связаться</h2><div class="footer-contact"><a class="top-phone" href="tel:+79997156651"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>+7 (999) 715-66-51</span></a><a href="mailto:bisill63@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg><span>bisill63@gmail.com</span></a><p><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg><span>Раменский муниципальный округ, д. Верея, Островецкое шоссе, д. 20</span></p><p><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><span>Ежедневно, 10:00–22:00</span></p></div></div>
       </div>
       <div class="footer-bottom"><span>© <span data-current-year>2026</span> Конный клуб Galant</span><div class="footer-bottom-links"><span>Отдых для всех и каждого</span><span>Фото: официальное сообщество Galant и Яндекс Карты</span></div></div>
     </div>
   </footer>
 
+  <button class="to-top" type="button" data-to-top aria-label="Вернуться к началу сайта" title="Наверх"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></button>
+
   <nav class="social-float" aria-label="Социальные сети">
-    <a class="social-link" href="https://vk.ru/horsegalant" target="_blank" rel="noopener noreferrer" aria-label="Galant во ВКонтакте"><span class="social-vk" aria-hidden="true">VK</span></a>
-    <a class="social-link" href="https://t.me/+79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg></a>
+    <a class="social-link" href="https://vk.ru/club130927678" target="_blank" rel="noopener noreferrer" aria-label="Galant во ВКонтакте"><span class="social-vk" aria-hidden="true">VK</span></a>
+    <a class="social-link" href="https://t.me/Kk_Galant" target="_blank" rel="noopener noreferrer" aria-label="Galant в Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg></a>
     <a class="social-link" href="https://wa.me/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в WhatsApp"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></a>
     <a class="social-link" href="https://viber.click/79997156651" target="_blank" rel="noopener noreferrer" aria-label="Galant в Viber"><svg class="icon" aria-hidden="true"><use href="#icon-viber"></use></svg></a>
   </nav>
+
+  <dialog class="story-modal" id="dragon-story" aria-labelledby="dragon-story-title">
+    <div class="story-hero">
+      <button class="story-close" type="button" data-dragon-close aria-label="Закрыть рассказ"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+      <div class="story-hero-inner">
+        <span class="kicker" style="color:var(--lime)">Помощь и потрясающие кадры</span>
+        <h2 id="dragon-story-title">Фотосессия с конём <em>Драгоном</em></h2>
+        <p>Встретьтесь с Драгоном — и подарите ему шанс на спокойную, счастливую жизнь. А взамен унесите кадры, которые захочется пересматривать снова и снова.</p>
+      </div>
+    </div>
+    <div class="story-body">
+      <div class="story-main">
+        <h3 class="story-subhead">История Драгона</h3>
+        <p class="story-text">Драгон восстанавливается после ламинита — воспаления тканей внутри копыта, из‑за которого у лошади появляется сильная боль и хромота. Но тяжёлый путь ещё не конец: при заботе и правильном лечении у него есть шанс на спокойную, счастливую жизнь.</p>
+        <p class="story-text">Ваша оплата — прямая помощь Драгону: на эти деньги покупают медикаменты и ортопедические подковы, оплачивают визиты ветеринара. Часть стоимости идёт целевым образом на его лечение.</p>
+        <blockquote class="story-quote">«В этих снимках — красота, история и тепло того дня, когда вы подарили животному немного счастья».</blockquote>
+        <h3 class="story-subhead">Какие кадры вас ждут</h3>
+        <p class="story-text">Фотограф ловит и грацию большого животного, и тонкие, трогательные моменты вашего взаимодействия — взгляд, лёгкое доверие, тишину между вами. Снимки получаются живыми, душевными, без постановок.</p>
+        <p class="story-text">У нас есть и другие лошадки для фотосъёмки — выберите ту, что ближе по характеру и образу. Любимица гостей — старушка Моника: ей 27 лет, она белоснежно‑белая, и с ней получаются особенно нежные, почти сказочные кадры.</p>
+        <h3 class="story-subhead">Как пройдёт встреча</h3>
+        <p class="story-text story-text-small">Всё построено так, чтобы и лошади было спокойно, и вам было интересно участвовать. По желанию вы сможете:</p>
+        <ul class="story-list">
+          <li>аккуратно почистить коня — такие моменты получаются особенно душевными;</li>
+          <li>угостить лошадку — инструктор подскажет, что можно дать и как сделать это безопасно;</li>
+          <li>вместе с инструктором вывести лошадь на площадку — в спокойном темпе, без спешки.</li>
+        </ul>
+        <p class="story-text story-text-small" style="margin-top:22px">Также вы:</p>
+        <ul class="story-list">
+          <li>узнаете о реабилитации Драгона и о том, как важна каждая деталь;</li>
+          <li>прогуляетесь рядом до локации для кадров;</li>
+          <li>получите живые снимки без постановок.</li>
+        </ul>
+      </div>
+      <aside class="story-aside">
+        <div class="story-gallery">
+          <a href="assets/images/dragon/dragon-1.jpg" target="_blank" rel="noopener"><img src="assets/images/dragon/dragon-1.jpg" alt="Фотосессия с конём Драгоном в конном клубе Galant" loading="lazy"></a>
+          <a href="assets/images/dragon/dragon-2.jpg" target="_blank" rel="noopener"><img src="assets/images/dragon/dragon-2.jpg" alt="Драгон и гости клуба на фотосессии" loading="lazy"></a>
+          <a href="assets/images/dragon/dragon-3.jpg" target="_blank" rel="noopener"><img src="assets/images/dragon/dragon-3.jpg" alt="Красивые кадры с лошадью в конном клубе Galant" loading="lazy"></a>
+        </div>
+        <div class="story-facts">
+          <div><span class="story-fact-label">Стоимость</span><strong>3 500 ₽</strong><p>Консультация инструктора, фотосессия до 25 фото в лёгкой цветокоррекции. Целевая часть оплаты — на лечение Драгона.</p></div>
+          <div><span class="story-fact-label">Длительность</span><strong>40–60 минут</strong><p>Зависит от погоды и удачных кадров.</p></div>
+        </div>
+        <div class="story-cta">
+          <button class="button button-accent" type="button" data-booking="Фотосессия с Драгоном" data-duration="60">Записаться на фотосессию<svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+          <p>Конный клуб Galant, Раменский муниципальный округ, д. Верея, Островецкое шоссе, д. 20.</p>
+        </div>
+      </aside>
+    </div>
+    <div class="story-footer">
+      <span class="story-emblem"><svg class="icon" aria-hidden="true"><use href="#icon-spark"></use></svg></span>
+      <span>GALANT <small>конный клуб</small></span>
+    </div>
+  </dialog>
 
   <dialog class="booking-modal" id="booking" aria-labelledby="booking-title">
     <div class="modal-header"><div><h2 id="booking-title">Запись в клуб Galant</h2><p>Заполните форму — заявка откроется в выбранном мессенджере.</p></div><button class="modal-close" type="button" data-booking-close aria-label="Закрыть форму"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button></div>
@@ -281,6 +348,7 @@
       </div>
       <label class="form-consent"><input name="consent" type="checkbox" required><span>Я согласен(на) на обработку контактных данных для связи по записи.</span></label>
       <fieldset class="booking-channel-field"><legend>Куда отправить заявку</legend><div class="booking-channels" role="radiogroup" aria-label="Канал отправки"><button class="channel-btn is-active" type="button" data-booking-channel="whatsapp" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span>WhatsApp</span></button><button class="channel-btn" type="button" data-booking-channel="telegram" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"></use></svg><span>Telegram</span></button><button class="channel-btn" type="button" data-booking-channel="vk" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-vk"></use></svg><span>ВКонтакте</span></button><button class="channel-btn" type="button" data-booking-channel="sms" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>SMS</span></button></div></fieldset>
+      <a class="booking-channel-link" data-booking-channel-link href="#" target="_blank" rel="noopener noreferrer" hidden></a>
       <div class="booking-copy" hidden><label for="booking-message">Текст заявки</label><textarea id="booking-message" rows="5" readonly></textarea><button class="button button-outline button-small" type="button" data-booking-copy>Скопировать<svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></button></div>
       <p class="form-status" data-form-status aria-live="polite"></p>
       <div class="modal-actions"><a class="modal-phone" href="tel:+79997156651"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>Лучше по телефону</span></a><button class="button button-accent" type="submit">Отправить заявку<svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></button></div>
