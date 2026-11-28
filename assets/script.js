@@ -34,10 +34,6 @@
     body.classList.toggle('menu-open', open);
     menuToggle.setAttribute('aria-expanded', String(open));
     mobileMenu.setAttribute('aria-hidden', String(!open));
-    if (open) {
-      document.querySelector('[data-social-float]')?.classList.remove('is-open');
-      document.querySelector('[data-social-toggle]')?.setAttribute('aria-expanded', 'false');
-    }
   };
 
   menuToggle?.addEventListener('click', () => setMenu(!body.classList.contains('menu-open')));
@@ -206,31 +202,6 @@
   photoDialog?.addEventListener('cancel', (event) => {
     event.preventDefault();
     closePhoto();
-  });
-
-  const socialFloat = document.querySelector('[data-social-float]');
-  const socialToggle = document.querySelector('[data-social-toggle]');
-  const setSocialOpen = (open) => {
-    if (!socialFloat || !socialToggle) return;
-    socialFloat.classList.toggle('is-open', open);
-    socialToggle.setAttribute('aria-expanded', String(open));
-  };
-  socialToggle?.addEventListener('click', (event) => {
-    event.stopPropagation();
-    setSocialOpen(!socialFloat.classList.contains('is-open'));
-    if (socialFloat.classList.contains('is-open')) setMenu(false);
-  });
-  document.addEventListener('click', (event) => {
-    if (socialFloat?.classList.contains('is-open') && !socialFloat.contains(event.target)) setSocialOpen(false);
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && socialFloat?.classList.contains('is-open')) {
-      setSocialOpen(false);
-      socialToggle?.focus();
-    }
-  });
-  socialFloat?.querySelectorAll('.social-panel a').forEach((link) => {
-    link.addEventListener('click', () => setSocialOpen(false));
   });
 
   const toTop = document.querySelector('[data-to-top]');
